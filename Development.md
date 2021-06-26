@@ -1,7 +1,9 @@
 The project is mainly written in TypeScript and runs in Electron. We recommend using
 [VSCode](https://code.visualstudio.com/) as an IDE with excellent TypeScript support.
 
-## Building and running the application
+## Getting Started
+
+### Building and running the application
 
 You need to have [NodeJS](https://nodejs.org/en/download/) and a package manager such as [Yarn](https://yarnpkg.com/lang/en/docs/install/) installed.
 Then run the following commands to get started:
@@ -10,21 +12,12 @@ Then run the following commands to get started:
 2. Run `yarn dev` to build the project files to the `/build` directory. This will keep running to immediately build changed files when they are updated.
 3. In a second terminal, run `yarn start` to start the application. Refresh the window (Ctrl/Cmd + R) after modifying a file to load the updated build files.
 
-## Libraries and frameworks
-
-| Name                                                                        | Function            | Description                                                                                                                                                                                                                                 |
-| --------------------------------------------------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Electron](https://electronjs.org/docs/tutorial/quick-start)                | Application runtime | Makes it possible to run a website as a desktop application.                                                                                                                                                                                |
-| [ReactJS](https://reactjs.org/docs/getting-started.html)                    | UI library          | Makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes.                                         |
-| [MobX](https://mobx.js.org/getting-started.html)                            | State management    | This is where the application state is managed. Entities fetched from the backend are stored here, actions are used to update them and they are observable so that the UI can update accordingly.                                           |
-| [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) | Database            | IndexedDB is built-in to browsers so this was the easiest to configure. A downside is that is only works in the renderer process of Electron. A strong alternative would be SQLite3.      
-
-## IDE Setup
+### IDE Setup
 
 Linting has been configured with ESLint so that the code style stays consistent (indenting, variable names, use of parentheses, etc.).
 If you install it as an [extension in your IDE](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), it'll warn you about problems and can automatically fix them in most cases.
 
-## Testing
+### Testing
 
 Testing has been configured with [Jest](https://jestjs.io/).
 The convention for unit test files is to add them to the same directory as the file you are testing as `[filename].test.ts`.
@@ -35,7 +28,44 @@ Jest also offers some useful options, such as running `yarn test Backend` which 
 
 The codebase is currently not exhaustively covered by tests. They are therefore not required for contributions, though they are appreciated.
 
-## Styling
+
+## Libraries and frameworks
+
+| Name                                                                        | Function            | Description                                                                                                                                                                                                                                 |
+| --------------------------------------------------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Electron](https://electronjs.org/docs/tutorial/quick-start)                | Application runtime | Makes it possible to run a website as a desktop application.                                                                                                                                                                                |
+| [ReactJS](https://reactjs.org/docs/getting-started.html)                    | UI library          | Makes it painless to create interactive UIs. Design simple views for each state in your application, and React will efficiently update and render just the right components when your data changes.                                         |
+| [MobX](https://mobx.js.org/getting-started.html)                            | State management    | This is where the application state is managed. Entities fetched from the backend are stored here, actions are used to update them and they are observable so that the UI can update accordingly.                                           |
+| [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) | Database            | IndexedDB is built-in to browsers so this was the easiest to configure. A downside is that is only works in the renderer process of Electron. A strong alternative would be SQLite3.      
+
+### Conventions
+
+#### Naming
+
+##### Code
+
+| Item              | Convention  | Example                          | Exception                            |
+| ----------------- | ----------- | -------------------------------- | ------------------------------------ |
+| modules           | kebab-case  | `menu-items.ts`                  | React Component/class data structure |
+| interfaces        | IPascalCase | `ISerializable`                  |
+| types             | PascalCase  | `LocationStore`                  |
+| enum variants     | PascalCase  | `enum FileOrder { Asc, Desc }`   |
+| functions/methods | camelCase   | `function generateID() { ... }`  | alternatively: arrow functions       |
+| React components  | PascalCase  | `const Outliner = () => { ... }` |
+| local variables   | camelCase   | `const myVariable = ...;`        |
+
+### Style
+
+| Item            | Convention   | Example              | Exception |
+| --------------- | ------------ | -------------------- | --------- |
+| modules         | kebab-case   | `settings.scss`      |
+| SASS-variables  | \$kebab-case | `$background-color`  |
+| CSS-variables   | --kebab-case | `--background-color` |
+| classes         | .kebab-case  | `.button`            |
+| ids             | #kebab-case  | `#outliner`          |
+| data attributes | kebab-case   | `data-dnd`           |
+
+##### Styling
 
 All styles are defined using [SASS](https://sass-lang.com/guide).
 There are two locations where styles are defined:
