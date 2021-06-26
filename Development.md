@@ -54,7 +54,7 @@ The codebase is currently not exhaustively covered by tests. They are therefore 
 | React components  | PascalCase  | `const Outliner = () => { ... }` |
 | local variables   | camelCase   | `const myVariable = ...;`        |
 
-### Style
+##### Style
 
 | Item            | Convention   | Example              | Exception |
 | --------------- | ------------ | -------------------- | --------- |
@@ -65,7 +65,7 @@ The codebase is currently not exhaustively covered by tests. They are therefore 
 | ids             | #kebab-case  | `#outliner`          |
 | data attributes | kebab-case   | `data-dnd`           |
 
-##### Styling
+### Styling
 
 All styles are defined using [SASS](https://sass-lang.com/guide).
 There are two locations where styles are defined:
