@@ -1,4 +1,4 @@
-## How export my library to another computer?
+## How do I export my library to another computer?
 
 TODO: Answer
 
