@@ -1,3 +1,15 @@
+The project is mainly written in TypeScript and runs in Electron. We recommend using
+[VSCode](https://code.visualstudio.com/) as an IDE with excellent TypeScript support.
+
+## Building and running the application
+
+You need to have [NodeJS](https://nodejs.org/en/download/) and a package manager such as [Yarn](https://yarnpkg.com/lang/en/docs/install/) installed.
+Then run the following commands to get started:
+
+1. Run `yarn install` to install or update all necessary dependencies.
+2. Run `yarn dev` to build the project files to the `/build` directory. This will keep running to immediately build changed files when they are updated.
+3. In a second terminal, run `yarn start` to start the application. Refresh the window (Ctrl/Cmd + R) after modifying a file to load the updated build files.
+
 ## IDE Setup
 
 Linting has been configured with ESLint so that the code style stays consistent (indenting, variable names, use of parentheses, etc.).
