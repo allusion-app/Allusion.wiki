@@ -2,7 +2,7 @@
 
 TODO: Answer
 
-## How to increase system limit for number of file watchers?
+## How to increase the system limit for number of file watchers?
 
 At the moment one location maps to one file watcher. If you have many locations, depending on the operating system you might run into the error `Error: ENOSPC: System limit for number of file watchers reached` or similar.
 
