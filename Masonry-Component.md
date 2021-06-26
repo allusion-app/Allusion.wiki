@@ -2,4 +2,4 @@ The layout of images in the gallery is computed in a module written in Rust, com
 
 We make use of the image resolutions stored in the database to recompute the entire layout whenever the active list of images or the viewport dimensions change. Even for thousands of images, this can be performed in less than a millisecond.
 
-TODO: Explain how the component works and the WASM module.
+TODO: Explain what the WASM module does.
