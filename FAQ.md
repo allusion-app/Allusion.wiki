@@ -1,6 +1,6 @@
 ## How do I export my library to another computer?
 
-TODO: Answer
+TODO: Explain backup feature and reading/writing tags to files.
 
 ## What does `Error: ENOSPC: System limit for number of file watchers reached` mean?
 
