@@ -1,1 +1,1 @@
-Welcome to the VisualLibrary wiki!
+Welcome to the Allusion wiki!
